@@ -1,7 +1,7 @@
 # GraphQL Weather App 🌤️
 
-An interactive weather app built with **Next.js**, **TypeScript**, **GraphQL**, and **StepZen**.
-Fetch real-time weather data with GraphQL queries and display it in a clean UI.
+An **interactive weather app** built with **Next.js**, **TypeScript**, **GraphQL**, and **StepZen** — delivering **real-time weather data** through seamless **GraphQL queries**.  
+The app features a **modern, responsive dashboard** powered by **Apollo Client**, **Tremor charts**, and **Tailwind CSS**, providing a clean and insightful visualization of live weather metrics.
 
 ## 🖼️ Screenshots
 
